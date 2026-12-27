@@ -6,8 +6,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o HtmlToApk.zip
-      - run: sed -i "s/HTML to APK/TunaCan HTML/" app/src/main/AndroidManifest.xml
-      - run: if [ -f icon.png ]; then cp icon.png app/src/main/res/drawable-nodpi/app_icon.png; fi
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
